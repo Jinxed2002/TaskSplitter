@@ -79,3 +79,6 @@ nbproject/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ===== Project docs (local only) =====
+Docs and Artifacts/

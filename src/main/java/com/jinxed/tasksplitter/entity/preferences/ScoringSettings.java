@@ -104,7 +104,6 @@ public class ScoringSettings {
 
     @AssertTrue(message = "requirement bands must be increasing")
     private boolean isRequirementBandsOrdered() {
-        return requirementsBand1Max == null || requirementsBand2Max == null
-                || requirementsBand1Max < requirementsBand2Max;
+        return requirementsBand1Max == null || requirementsBand2Max == null || requirementsBand1Max < requirementsBand2Max;
     }
 }
